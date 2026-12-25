@@ -145,7 +145,10 @@
           '<div class="title"><span class="badge ' + p.kind + '">' + lab[p.kind] + '</span>' + highlight(p.title, hlTerms) + '</div>' +
           '<div class="authors">' + boldSelf(highlight(p.authors, hlTerms)) + '</div>' +
           '<div class="venue">' + highlight(p.venue, hlTerms) + '</div>' +
-          '<div class="actions"><a href="https://scholar.google.com/scholar?q=' + q + '" target="_blank" rel="noopener">' + lab.scholar + '</a>' +
+          '<div class="actions">' +
+          (p.pdf ? '<a href="' + esc(p.pdf) + '" target="_blank" rel="noopener noreferrer" aria-label="' +
+            esc(Core.tx('Open PDF for ', 'Άνοιγμα PDF για ') + p.title) + '">PDF</a>' : '') +
+          '<a href="https://scholar.google.com/scholar?q=' + q + '" target="_blank" rel="noopener">' + lab.scholar + '</a>' +
           '<a href="#" data-cite="' + p.n + '">' + lab.copy + '</a></div>' +
           '</div>';
       }).join('') + '</div></div>'

@@ -114,6 +114,7 @@ window.PUBS = [
 },
 {
 "n": 15,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/201501_NOISE_elsevier_culture.pdf",
 "authors": "A. Koutsoudis, G. Ioannakis, B. Vidmar, F. Arnaoutoglou, C. Chamzas",
 "title": "Using noise function-based patterns to enhance photogrammetric 3D Reconstruction performance of featureless surfaces",
 "venue": "Journal of Cultural Heritage, 2015",
@@ -122,6 +123,7 @@ window.PUBS = [
 },
 {
 "n": 16,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/20140623_ISPRS2014_Italy.pdf",
 "authors": "A. Simeonidis, G. Ioannakis, A. Koutsoudis, C. Chamzas",
 "title": "Inheriting texture maps between different complexity 3D meshes",
 "venue": "ISPRS Technical Commission V Symposium 2014, 23 - 25 June, 2014 - Riva del Garda, Italy",
@@ -130,6 +132,7 @@ window.PUBS = [
 },
 {
 "n": 17,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/20140515SETN_IOANNINA.pdf",
 "authors": "S. Tsekeridou, V. Tsetsos, A. Chalamandaris, C. Chamzas, T. Filippou, C. Pantsoglou",
 "title": "iGuide: Socially-Enriched Mobile Tourist Guide for Unexplored Sites",
 "venue": "SETN2014, 8th Hellenic Conference on Artificial Intelligence, pp. 603-614, Ioannina, May 15-17, 2014 and Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics), 8445 LNCS, pp. 603-614",
@@ -138,6 +141,7 @@ window.PUBS = [
 },
 {
 "n": 18,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/201305_3D_EVALUATE_elsevier_culture.pdf",
 "authors": "A. Koutsoudis, B. Vidmar, G. Ioannakis, F. Arnaoutoglou, G. Pavlidis, C. Chamzas",
 "title": "Multi-image 3D reconstruction data evaluation",
 "venue": "Journal of Cultural Heritage, 2014, 15 (1)",
@@ -154,6 +158,7 @@ window.PUBS = [
 },
 {
 "n": 20,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/201310_3DR_Springer.pdf",
 "authors": "A. Koutsoudis, I. Pratikakis,C. Chamzas",
 "title": "On 3D object retrieval benchmarking",
 "venue": "3D Research Journal, Vol.4, Issue 4, December 2013",
@@ -162,6 +167,7 @@ window.PUBS = [
 },
 {
 "n": 21,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/201111_3D_Scene_elsevier_culture.pdf",
 "authors": "A. Koutsoudis, K. Stavroglou, G. Pavlidis, C. Chamzas",
 "title": "3DSSE – A 3D Scene Search Engine: Exploring 3D scenes using keywords",
 "venue": "Journal of Cultural Heritage, 2012, 13 (2) pp 187-194",
@@ -170,6 +176,7 @@ window.PUBS = [
 },
 {
 "n": 22,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/20100922_IEEE_SWARCH_3d_Pottery.pdf",
 "authors": "A. Koutsoudis, G. Pavlidis, C. Chamzas",
 "title": "Detecting Shape Similarities in 3D Pottery Repositories",
 "venue": "Fourth IEEE International Conference on Semantic Computing (IEEE ICSC2010), September 22-24, 2010, Carnegie Mellon University, Pittsburgh, PA, USA",
@@ -178,6 +185,7 @@ window.PUBS = [
 },
 {
 "n": 23,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/201008_3D_Pottery_content_based_retrieval.pdf.pdf",
 "authors": "A. Koutsoudis, G. Pavlidis,V. Liami, D. Tsiafakis, C. Chamzas",
 "title": "3D Pottery Content Based Retrieval Based on Pose Normalisation and Segmentation",
 "venue": "Journal of Cultural Heritage, Volume 11, Issue2, July-September. 2010, Pages 329-338",
@@ -186,6 +194,7 @@ window.PUBS = [
 },
 {
 "n": 24,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/20100217_IASTED_conf.pdf",
 "authors": "G. Pavlidis, F. Arnaoutoglou, A. Koutsoudis, C. Chamzas",
 "title": "Virtual Walkthrough in a Lost Town - The Virtual Argostoli",
 "venue": "IASTED, Accepted, February 17-19 2010, Innsbruck, Austria",
@@ -194,6 +203,7 @@ window.PUBS = [
 },
 {
 "n": 25,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/200903_Eurographics.pdf",
 "authors": "A. Koutsoudis, C. Chamzas",
 "title": "A 3D pottery content based retrieval method",
 "venue": "Eurographics 2009, Munich, Germany, March 30 - April 3, 2009",
@@ -202,6 +212,7 @@ window.PUBS = [
 },
 {
 "n": 26,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/200903_Williamsburg_3D%20Pottery%20Shape%20Similarity%20Matching.pdf",
 "authors": "A. Koutsoudis, C. Chamzas",
 "title": "3D Pottery Shape Matching Based On Digital Signatures",
 "venue": "Computer Applications And Quantitative Methods In Archaeology 2009, Williamsburg, Virginia, USA 22-26 March 2009",
@@ -210,6 +221,7 @@ window.PUBS = [
 },
 {
 "n": 27,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/20081020_VSMM08.pdf",
 "authors": "A. Koutsoudis, F. Arnaoutoglou, G. Pavlidis, D. Tsiafakis, C. Chamzas",
 "title": "A Versatile Workflow for 3D Reconstructions and Modeling of Cultural Heritage Sites Based on Open Source Software",
 "venue": "VSMM08 14th international conference on virtual systems and multimedia dedicated to Digital Heritage, October 20th - 25th, 2008, Cyprus",
@@ -218,6 +230,7 @@ window.PUBS = [
 },
 {
 "n": 28,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/200809_QP_elsevier_culture.pdf",
 "authors": "A. Koutsoudis, G. Pavlidis, F.Arnaoutoglou, D. Tsiafakis, C. Chamzas",
 "title": "qp: A Tool for Generating 3D Models of Ancient Greek Pottery",
 "venue": "Journal of Cultural Heritage, Volume, Accepted for Publication Issue, 2008, Pages",
@@ -226,6 +239,7 @@ window.PUBS = [
 },
 {
 "n": 29,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/20080414_Eurografics.pdf",
 "authors": "A. Koutsoudis, G. Pavlidis, F. Arnaoutoglou, D. Tsiafakis, C. Chamzas",
 "title": "A 3D Pottery Database for Benchmarking Content Based Retrieval Mechanisms",
 "venue": "Eurografics 2008, Crete, Greece, April 14-18, 2008",
@@ -234,6 +248,7 @@ window.PUBS = [
 },
 {
 "n": 30,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/20080327_3D_London.pdf",
 "authors": "C. Makarona, A. Koutsoudis, F. Arnaoutoglou, N. Tsirliganis, J. A. Stratis, C. Chamzas",
 "title": "Towards a Complete Digitisation of Post Byzantine Icon",
 "venue": "Conference on 3D Colour Laser Scanning, London, England, March 27-28 2008",
@@ -242,6 +257,7 @@ window.PUBS = [
 },
 {
 "n": 31,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/20080328_3D_London.pdf",
 "authors": "A. Koutsoudis, F. Arnaoutoglou, G. Pavlidis, V. Tsioukas, C. Chamzas",
 "title": "Creating Internet Friendly 3D Tours Using 3D Range Scanner Data",
 "venue": "Conference on 3D Colour Laser Scanning, London, England, March 27-28 2008",
@@ -250,6 +266,7 @@ window.PUBS = [
 },
 {
 "n": 32,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/200707_orlando_KGCM.pdf",
 "authors": "A. Koutsoudis, F. Arnaoutoglou, G. Pavlidis, C. Chamzas",
 "title": "3D content-based visualization of databases",
 "venue": "International Conference on Knowledge Generation, Communication and Management, Orlando, Florida, U.S.A. July 8-11, 2007",
@@ -258,6 +275,7 @@ window.PUBS = [
 },
 {
 "n": 33,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/200703_1_elsevier_culture.pdf",
 "authors": "A. Koutsoudis, F. Arnaoutoglou, C. Chamzas",
 "title": "On 3D reconstruction of the old city of Xanthi. A minimum budget approach to virtual touring based on photogrammetry",
 "venue": "Journal of Cultural Heritage, Volume 8, Issue 1, January-March 2007, Pages 26-31",
@@ -266,6 +284,7 @@ window.PUBS = [
 },
 {
 "n": 34,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/200703_2_elsevier_culture.pdf",
 "authors": "G. Pavlidis, A. Koutsoudis, Arnaoutoglou F.,V. Tsioukas, C. Chamzas",
 "title": "Methods for 3D digitization of Cultural Heritage",
 "venue": "Journal of Cultural Heritage, Volume 8, Issue 1, January-March 2007, Pages 93-98",
@@ -274,6 +293,7 @@ window.PUBS = [
 },
 {
 "n": 35,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/20061030_VAST_conf.pdf",
 "authors": "F. Arnaoutoglou, A. Koutsoudis, G. Pavlidis, V. Tsioukas, C. Chamzas",
 "title": "Towards a versatile handheld 3D Laser Scanner",
 "venue": "The 7th International Symposium on Virtual Reality, Archaeology and Cultural Heritage (VAST 2006),Nicosia, Cyprus, 30 October - 4 November, 2006, pp 7-12",
@@ -282,6 +302,7 @@ window.PUBS = [
 },
 {
 "n": 36,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/20061010_ICIP.pdf",
 "authors": "Zagoris K., Papamarkos N. and Chamzas C.",
 "title": "A web document image retrieval system based on word spotting",
 "venue": "ICIP2006, Atlanta, USA,, October 2006",
@@ -290,6 +311,7 @@ window.PUBS = [
 },
 {
 "n": 37,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/200609_Springer_Lecture_notes.pdf",
 "authors": "Tsekeridou S., Kokonozi A., Stavroglou K., Chamzas C.",
 "title": "MPEG-7 based metadata extrensins for traditional Greek Music Retrieval",
 "venue": "MRCS Conference, Instanbul Turkey, 11-13 September 2006",
@@ -298,6 +320,7 @@ window.PUBS = [
 },
 {
 "n": 38,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/200606_mytilini_MusicGalaxies.pdf",
 "authors": "Pavlidis G., Tsiafakis D, Arnaoutoglou F., Balla K., Chamzas C., Pikrakis A.",
 "title": "Musical Universe",
 "venue": "3-rd International Conference on Museology, Mytilene, 5-8 June 2006",
@@ -306,6 +329,7 @@ window.PUBS = [
 },
 {
 "n": 39,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/200606_mytilini_VirtualMuseums.pdf",
 "authors": "Pavlidis G., Tsiafakis D, Arnaoutoglou F., Chamzas C., Provopoulos G., Chatzopoulos S.",
 "title": "MOMI: A dynamic and internet-based 3D virtual museum of musical instruments",
 "venue": "3-rd International Conference on Museology, Mytilene, 5-8 June 2006",
@@ -314,6 +338,7 @@ window.PUBS = [
 },
 {
 "n": 40,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/200606_mytilini_Digitek.pdf",
 "authors": "Pavlidis G.,. Tsiafakis D, Koutsoudis A., Arnaoutoglou F., Chamzas C.",
 "title": "Recording Cultural Heritage",
 "venue": "3-rd International Conference on Museology, Mytilene, 5-8 June 2006",
@@ -322,6 +347,7 @@ window.PUBS = [
 },
 {
 "n": 41,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/200606_mytilini_Mani.pdf",
 "authors": "Pavlidis G., Tsirliganis N., Tsiafakis D., Arnaoutoglou F., Chamzas C., Tsoukas V., Mpakourou E., Mexia A.",
 "title": "3D digitization of monuments: the case of Mani",
 "venue": "3-rd International Conference on Museology, Mytilene, 5-8 June 2006",
@@ -330,6 +356,7 @@ window.PUBS = [
 },
 {
 "n": 42,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/20051115_Lecture_Notes.pdf",
 "authors": "M. Makridis, N. Papamarkos and C. Chamzas",
 "title": "An Innovative Algorithm for Solving Jigsaw Puzzles Using Geometrical and Color Features",
 "venue": "10th Iberoamerican Congress on Pattern Recognition, X CIARP, Havana, Cuba, November 15-18, 2005",
@@ -338,6 +365,7 @@ window.PUBS = [
 },
 {
 "n": 43,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/200510_CIPA_Photogrammetic.pdf",
 "authors": "Tsioukas V., Tsirliganis N., Pavlidis G., Arnaoutoglou F., Chamzas Ch., Mpakourou E., Mexia A.",
 "title": "Photogrammetic Modeling Of Byzant ine Churches",
 "venue": "CIPA 2005 - XX International Symposium, 26 Sept. - 1 Oct., 2005, Torino, Italy",
@@ -346,6 +374,7 @@ window.PUBS = [
 },
 {
 "n": 44,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/200509_elsevier.pdf",
 "authors": "G. Pavlidis, A. Tsompanopoulos, N. Papamarkos and C. Chamzas",
 "title": "A multi-segment image coding and transmission scheme",
 "venue": "Signal Processing, Elsevier, Volume 85, Issue 9, September 2005, pp 1827-1844",
@@ -354,6 +383,7 @@ window.PUBS = [
 },
 {
 "n": 45,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/200506_elsevier.pdf",
 "authors": "George Pavlidis and Christodoulos Chamzas",
 "title": "Compressing the background layer in compound images, using JPEG and data filling",
 "venue": "Signal Processing: Image Communication, Volume 20, Issue 5, June 2005, Pages 487-502",
@@ -362,6 +392,7 @@ window.PUBS = [
 },
 {
 "n": 46,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/200410_ICIP_ieee_cnf.pdf",
 "authors": "George Pavlidis, Sofia Tsekeridou and Christodoulos Chamzas",
 "title": "JPEG-Matched Data Filling of Sparse Images",
 "venue": "ICIP 2004, Singapore",
@@ -370,6 +401,7 @@ window.PUBS = [
 },
 {
 "n": 47,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/200412_elsevier_culture.pdf",
 "authors": "Tsirliganis N., Pavlidis G., Koutsoudis A., Papadopoulou D., Tsompanopoulos A., Stavroglou K., Loukou Z., Chamzas C.",
 "title": "Archiving Cultural Objects in the 21st Century",
 "venue": "Journal of Cultural Heritage, Volume 5, Issue 4, October-December 2004, Pages 379-384",
@@ -378,6 +410,7 @@ window.PUBS = [
 },
 {
 "n": 48,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/20040329_EVA_conf.pdf",
 "authors": "D. Tsiafakis, N. Tsirliganis, G. Pavlidis, V. Evangelidis, C. Chamzas",
 "title": "Karabournaki -Recording the Past: t h e Digitization of an Archaeological Site",
 "venue": "EVA 2004:Conference of Electronic Imaging and the Visual Arts, March 29-April2, 2004, Florence, Italy",
@@ -386,6 +419,7 @@ window.PUBS = [
 },
 {
 "n": 49,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/200403_IEEE_JPEG2000.pdf",
 "authors": "Politou E., Pavlidis G., Chamzas C.",
 "title": "JPEG2000 and dissemination of cultural heritage over the Internet",
 "venue": "IEEE Transactions on Image Processing, Vol. 13, No. 3, March 2004, pp 293-301",
@@ -394,6 +428,7 @@ window.PUBS = [
 },
 {
 "n": 50,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/200312_digicult.pdf",
 "authors": "Nestor C. Tsirliganis, Fotis Arnaoutoglou, Anestis Koutsoudis, George Pavlidis, Christodoulos Chamzas",
 "title": "3D-ArchGIS: Archiving Cultural Heritage in a 3D Multimedia Space",
 "venue": "DigiCult.Info: A Newsletter on Digital Culture, December 2003, Issue 6, 6-10",
@@ -410,6 +445,7 @@ window.PUBS = [
 },
 {
 "n": 52,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/200306_ISPA_ieee_cnf.pdf",
 "authors": "Strouthopoulos, C.; Papantarkos, N.; Atsalakis, A.; Chamzas, C.",
 "title": "Text identification in color documents",
 "venue": "Proceedings of the 3rd International Symposium on Image and Signal Processing and Analysis, 2003. ISPA 2003, Pages 702 - 705",
@@ -418,6 +454,7 @@ window.PUBS = [
 },
 {
 "n": 53,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/200307_elsevier.pdf",
 "authors": "G. Pavlidis, A. Tsompanopoulos, N. Papamarkos and C. Chamzas",
 "title": "JPEG2000 over noisy communication channels: Thorough evaluation and cost analysis",
 "venue": "Signal Processing: Image Communication, Volume 18, Issue 6, July 2003, Pages 497-514",
@@ -426,6 +463,7 @@ window.PUBS = [
 },
 {
 "n": 54,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/20020922_ICIP_ieee_conf.PDF",
 "authors": "G. Pavlidis, A. Tsompanopoulos, N. Papamarkos, C. Chamzas",
 "title": "JPEG2000 over Noisy Communication Channels - The Cost Analysis Aspect",
 "venue": "IEEE ICIP 2002, Rochester - New York, USA, Sep. 22-25, 2002",
@@ -434,6 +472,7 @@ window.PUBS = [
 },
 {
 "n": 55,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/200209_IEEE_Outband.pdf",
 "authors": "Salkintzis, A. K. and Chamzas, C.",
 "title": "An Outband Paging Protocol for Energy-Efficient Mobile Communications",
 "venue": "IEEE Transactions on Broadcasting, vol. 48, pp. 246-256, Sep, 2002",
@@ -442,6 +481,7 @@ window.PUBS = [
 },
 {
 "n": 56,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/20020702_DSP_ieee_conf.PDF",
 "authors": "N. Tsirliganis, G. Pavlidis, A. Koutsoudis, E. Politou, A. Tsompanopoulos, K. Stavroglou, C. Chamzas",
 "title": "New Ways in Digitization and Visualization of Cultural Objects",
 "venue": "Proc. IEEE DSP 2002, Santorini, Greece, July 1-3, 2002",
@@ -450,6 +490,7 @@ window.PUBS = [
 },
 {
 "n": 57,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/20020619_3DPVT_Padova_conf.PDF",
 "authors": "Tsirliganis N., Pavlidis G., Koutsoudis A., Papadopoulou D., Tsompanopoulos A., Stavroglou K., Loukou Z., Chamzas C.",
 "title": "Archiving 3D Cultural Objects with surface pointwise data base information",
 "venue": "First International Symposium on 3D Data Processing Visualization and Transmission (3DPVT 2002), June 19-21, 2002, in Padova, Italy",
@@ -458,6 +499,7 @@ window.PUBS = [
 },
 {
 "n": 58,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/20020325_EVA_conf.pdf",
 "authors": "Politou E., Tsevremes I., Tsompanopoulos A., PavlidisG., Kazakis A., Chamzas C.",
 "title": "Ark of Refugee Heirloom",
 "venue": "- A Cultural Heritage Database, EVA 2002:Conference of Electronic Imaging and the Visual Arts, March 25-29, 2002, Florence, Italy",
@@ -466,6 +508,7 @@ window.PUBS = [
 },
 {
 "n": 59,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/20011228_IEEE_conf.pdf",
 "authors": "Myridis N., Chamzas C.",
 "title": "1-D sampling using nonuniform samples and Bessel functions",
 "venue": "The 1st IEEE International Symposium on Signal Processing and Information Technology, December 28-30, 2001, Cairo, Egypt",
@@ -474,6 +517,7 @@ window.PUBS = [
 },
 {
 "n": 60,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/20011128_VAST_conf.PDF",
 "authors": "N. Tsirliganis, G. Pavlidis, A. Tsompanopoulos, D. Papadopoulou, Z. Loukou, E. Politou, K. Stavroglou, C. Chamzas",
 "title": "Integrated Documentation of Cultural Heritage through 3D imaging and multimedia database",
 "venue": "VAST2001: Virtual Reality, Archaeology and Cultural Heritage 28-30 November 2001, Glyfada, Athens, Greece",
@@ -482,6 +526,7 @@ window.PUBS = [
 },
 {
 "n": 61,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/20011007_ICIP_ieee_conf.PDF",
 "authors": "Strouthopoulos C., Papamarkos N., Atsalakis A., Chamzas C.",
 "title": "Locating Text in Color Documents",
 "venue": "ICIP 2001, October 7-10, 2001, Thessaloniki, Greece",
@@ -490,6 +535,7 @@ window.PUBS = [
 },
 {
 "n": 62,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/20010902_AMCW_conf.pdf",
 "authors": "Myridis N., Chamzas C.",
 "title": "Assumptions of K-Angularly and Radially Bandlimited 2-D Functions in Medical Imaging",
 "venue": "First SIAM-EMS Conference AMCW 2001, September 2 - 6, 2001, Berlin",
@@ -498,6 +544,7 @@ window.PUBS = [
 },
 {
 "n": 63,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/20010514_SNRFAI_conf.pdf",
 "authors": "Pavlidis G., Tsompanopoulos A., Atsalakis A., Papamarkos N., Chamzas C.",
 "title": "A Vector Quantization-Entropy Coder Image Compression System",
 "venue": "SNRFAI,2001, May 14-18, 2001 Castello, Spain",
@@ -506,6 +553,7 @@ window.PUBS = [
 },
 {
 "n": 64,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/200006_ESMRMB_Myridis_conf.pdf",
 "authors": "Myridis N., Chamzas C.",
 "title": "Radial Trajectories in MRI: Uniform and Bessel Nonuniform Sampling",
 "venue": "17-th Meeting of ESMRMB,, September 14-17 2000, Paris, France",
@@ -514,6 +562,7 @@ window.PUBS = [
 },
 {
 "n": 65,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/200011_Multidim_Myridis.pdf",
 "authors": "Myridis N., Chamzas C.",
 "title": "Bounds on Functions with N- th order Bandlimited Hankel Transforms",
 "venue": "Multidimensional Systems and Signal Processing, An International Journal, Vol. 11, No.3, pp 277-283, Jul. 2000",
@@ -522,6 +571,7 @@ window.PUBS = [
 },
 {
 "n": 66,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/200005_IEEE_performance.pdf",
 "authors": "Salkintzis A.K., Chamzas C.",
 "title": "Performance Analysis of a Downlink MAC Protocol with Power Saving-Support",
 "venue": "IEEE Transactions on Vehicular Technology, Vol. 49, No. 3, pp. 1029-1040, May 2000",
@@ -530,6 +580,7 @@ window.PUBS = [
 },
 {
 "n": 67,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/200001_acm_salkintzis.pdf",
 "authors": "Salkintzis A. K., C. Chamzas and P. Takis Mathiopoulos",
 "title": "Mobile Data Networks: Advanced Technologies and Services",
 "venue": "Editorial, ACM/ Baltzer Mobile Networks and Applications Journal vol. 5, no. 1, 2000",
@@ -538,6 +589,7 @@ window.PUBS = [
 },
 {
 "n": 68,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/199904_elsevier.pdf",
 "authors": "Strouthopoulos C., Papamarkos N. and Chamzas C.",
 "title": "PLA using RLSA and a neural network",
 "venue": "Engineering Applications of Artificial Intelligence , Volume 12, Issue 2, April 1999, Pages 119-138",
@@ -554,6 +606,7 @@ window.PUBS = [
 },
 {
 "n": 70,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/199903_microphones.pdf",
 "authors": "Sevastiadis Christos, Chamzas Christodoulos, Kalliris George, Papanikolaou George",
 "title": "Software for Estimation and Processing Simulation of Microphone Line Arrays",
 "venue": "137-th Meeting of the Acoustical Society of America, 2nd Convention of the European Acoustics Association, 15-19 March 1999, Munich, Germany",
@@ -562,6 +615,7 @@ window.PUBS = [
 },
 {
 "n": 71,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/199809_IEEE_Inband.pdf",
 "authors": "Salkintzis A.K., Chamzas C.",
 "title": "An In-Band Energy Saving Protocol for Mobile Data Networks",
 "venue": "IEEE Transactions on Communications, Vol. 46, No 9, pp 1194-1205, September 1998",
@@ -570,6 +624,7 @@ window.PUBS = [
 },
 {
 "n": 72,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/19980917_esmrmb98_geneva_cnf.pdf",
 "authors": "Myridis N., Chamzas C.",
 "title": "Evaluation and Study of k-space of the head phandom",
 "venue": "15-th Meeting of ESMRMB, 392, September 1998, Geneva, Switzerland",
@@ -578,6 +633,7 @@ window.PUBS = [
 },
 {
 "n": 73,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/199808_IEEE_DSP_conf.pdf",
 "authors": "Myridis N., Chamzas C.",
 "title": "Bounding Functions via N- th order Hankel Transform",
 "venue": "IEEE DSP Workshop, Bryce Canyon National Park, Utah, August 9-12, 1998",
@@ -586,6 +642,7 @@ window.PUBS = [
 },
 {
 "n": 74,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/19980712_IMDSP_cnf.pdf",
 "authors": "Myridis N., Chamzas C.",
 "title": "Analytical 3-D Projection Reconstruction",
 "venue": "10-th IEEE, Image and Multidimensional Digital Signal Processing (IMDSP) Workshop-98, Alpbach, Austria, July 12-18, 1998",
@@ -594,6 +651,7 @@ window.PUBS = [
 },
 {
 "n": 75,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/199806_ICT_conf.pdf",
 "authors": "Strouthopoulos C., Papamarkos N. and Chamzas C.",
 "title": "A page Layout Analysis System",
 "venue": "International Conference on Telecommunications, Porto Carras, Greece, 22-25 June 1998",
@@ -602,6 +660,7 @@ window.PUBS = [
 },
 {
 "n": 76,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/19980427_Rosette_ismrm_cnf.pdf",
 "authors": "Myridis N., Chamzas C.",
 "title": "n-Rosette Trajectory: A New Scheme For Fast MRI",
 "venue": "Society of Magnetic Resonance, Fifth Scientific Meeting, April 27 - May 3, 1998, Australia",
@@ -610,6 +669,7 @@ window.PUBS = [
 },
 {
 "n": 77,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/19980427_rhombus_ismem_cnf.pdf",
 "authors": "Myridis N., Chamzas C.",
 "title": "Rhombus Hankel Transform Reconstruction (RHTR) and Rosette Trajectories",
 "venue": "Society of Magnetic Resonance, Fifth Scientific Meeting, April 27 - May 3, 1998, Australia",
@@ -618,6 +678,7 @@ window.PUBS = [
 },
 {
 "n": 78,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/199803_ieee.pdf",
 "authors": "Myridis N., Chamzas C.",
 "title": "Sampling on Concentric Circles",
 "venue": "IEEE Transactions on Medical Imaging, Vol. 17, No 2, pp 294-299, April 1998",
@@ -626,6 +687,7 @@ window.PUBS = [
 },
 {
 "n": 79,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/199710_elsevier.pdf",
 "authors": "Salkintzis A.K., J.E.Pleyridis, C.S.Koukourlis, Chamzas C.",
 "title": "Design and Implementation of a low-cost wireless network for remote control and monitoring applications",
 "venue": "Microprocessors and Microsystems, Volume 21, Issue 2, October 1997, Pages 79-88",
@@ -634,6 +696,7 @@ window.PUBS = [
 },
 {
 "n": 80,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/199709_elsevier.pdf",
 "authors": "Gatos B., Papamarkos N. and Chamzas C.",
 "title": "Skew Detection and Text Line position determination in digitized documents",
 "venue": "International Journal of Pattern Recognition, Vol. 30, No. 9, pp1505-1519, Sept. 1997",
@@ -642,6 +705,7 @@ window.PUBS = [
 },
 {
 "n": 81,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/199708_2_elsevier.pdf",
 "authors": "Gatos B., Papamarkos N. and Chamzas C.",
 "title": "A Binary-Tree-Based OCR Technique for Machine-Printed Characters",
 "venue": "Engineering Applications of Artificial Intelligence, Vol. 10,No. 4, pp. 403-412, August 1997",
@@ -650,6 +714,7 @@ window.PUBS = [
 },
 {
 "n": 82,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/199708_elsevier.pdf",
 "authors": "Strouthopoulos C., Papamarkos N. and Chamzas C.",
 "title": "Identification of text-only areas in mixed type documents",
 "venue": "Engineering Applications of Artificial Intelligence, Vol. 10, No. 4, pp. 387-401, August 1997",
@@ -658,6 +723,7 @@ window.PUBS = [
 },
 {
 "n": 83,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/19970918_ESMRMB_cnf.pdf",
 "authors": "Myridis N., Chamzas C.",
 "title": "Sampling of MRI & MRS data by using Bessel Functions: An improvement of Signal Reconstruction",
 "venue": "14th ANNUAL MEETING EUROPEAN SOCIETY FOR MAGNETIC RESONANCE IN MEDICINE AND BIOLOGY (ESMRMB ’97), Brussels, September 18-21, 1997",
@@ -666,6 +732,7 @@ window.PUBS = [
 },
 {
 "n": 84,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/19970702_DSP97_cnf.pdf",
 "authors": "Myridis N., Papamarkos N., Chamzas C.",
 "title": "Sampling on Polar Coordinates",
 "venue": "13-th Internatonal Conference on Digital Signal Processing (DSP97), Santorini, 2-4 July 1997, Greece, pp 785-788",
@@ -674,6 +741,7 @@ window.PUBS = [
 },
 {
 "n": 85,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/19970623_COMCON.pdf",
 "authors": "Salkintzis A. K., Chamzas C.",
 "title": "Performance Analysis of a Page-and-Answer Protocol in a Broadcast Packet-Switched Channel",
 "venue": "6th International Conference on Advances in Communication and Control (COMCON 6), Corfu, Greece, 23-27 June 1997",
@@ -682,6 +750,7 @@ window.PUBS = [
 },
 {
 "n": 86,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/199705_diaxronia.pdf",
 "authors": "Γ. Κέκκερης, Α. Μπακαλίδης, Χ. Χαμζάς",
 "title": "Καταγραφή/Τεκμηρίωση Έργων Τέχνης με το Πρόγραμμα ART BASE: Αξιολόγηση Χρήσης του Προγράμματος με Μαθητές Γυμνασίου",
 "venue": "ΔΙΑΧΡΟΝΙΑ, Μάιος 1997, σελ. 74-83",
@@ -690,6 +759,7 @@ window.PUBS = [
 },
 {
 "n": 87,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/199704_elsevier.pdf",
 "authors": "Gatos B., Papamarkos N. and Chamzas C.",
 "title": "Using Curvature Features in a Multiclassifier OCR System",
 "venue": "Engineering Applications of Artificial Intelligence, Vol. 10, No. 2, pp. 213-224,April 1997",
@@ -698,6 +768,7 @@ window.PUBS = [
 },
 {
 "n": 88,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/199702_IEEE_Mobitex.pdf",
 "authors": "Salkintzis A.K., Chamzas C.",
 "title": "Mobile Packet Data Technology: A survey of MOBITEX",
 "venue": "IEEE Personal Communications, Vol. 4, No 1, February 1997, pp. 10-18",
@@ -714,6 +785,7 @@ window.PUBS = [
 },
 {
 "n": 90,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/199610_ICECS_ieee.cnf.pdf",
 "authors": "Chamzas C.",
 "title": "Adaptive Filters and Periodic Inputs: Conditions for an Exponential divergence",
 "venue": "IEEE International Conference on Electronics, Circuits and Systems, October 13-16 1996, Rodos, Greece, pp 844-847",
@@ -722,6 +794,7 @@ window.PUBS = [
 },
 {
 "n": 91,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/199609_IEEE_circuits.pdf",
 "authors": "Papamarkos N. and Chamzas C.",
 "title": "A new approach for the design of digital integrators",
 "venue": "IEEE Circuits and Systems (CAS), Vol. 43, Issue 9, Sept. 1996",
@@ -730,6 +803,7 @@ window.PUBS = [
 },
 {
 "n": 92,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/19960919_IWMC_Thessaloniki_cnf.pdf",
 "authors": "Salkintzis A.K., Chatzis S., Chamzas C.",
 "title": "An Energy Efficient Protocol for Mobile Computing Environment s",
 "venue": "International Workshop on Mobile Communications, September 19-21, 1996, Thessaloniki, Greece",
@@ -738,6 +812,7 @@ window.PUBS = [
 },
 {
 "n": 93,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/199609_ICIP_ieee_cnf.pdf",
 "authors": "Sampson D., Papadimitriou D., Chamzas C.",
 "title": "Post-processing of Block-coded Images at Low Bitrates",
 "venue": "1996 International Conference on Image Processing, September 16-19, 1996, Lausane, Switzerland, Vol 2 pp 1-4",
@@ -754,6 +829,7 @@ window.PUBS = [
 },
 {
 "n": 95,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/19960427_ISMRM_NY_cnf.pdf",
 "authors": "Myridis N., Chamzas C.",
 "title": "K-space Sampling: A new Trajectory and Two Reconstruction Methods",
 "venue": "Society of Magnetic Resonance, Fourth Scientific Meeting, April 27 - May 3, 1996, New York, New York, USA",
@@ -762,6 +838,7 @@ window.PUBS = [
 },
 {
 "n": 96,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/19951207_5hellenic_cnf.pdf",
 "authors": "Chatzis S., Salkintzis A.K., Chamzas C.",
 "title": "An Energy Saving Protocol for Data Networks using Out-of-Band Signaling",
 "venue": "5ο Πανελλήνιο Συνέδριο Πληροφορικής, Αθήνα, 7-9 Δεκεμβρίου 1995",
@@ -770,6 +847,7 @@ window.PUBS = [
 },
 {
 "n": 97,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/19950624_EVA_cnf.pdf",
 "authors": "A. Bakalides, G. Kekkeris and C. Chamzas",
 "title": "A Digital Art-Image Database Using Borland's Paradox",
 "venue": "Electronic Imaging & Visual Arts Conference (EVA 95), London, July 1995",
@@ -778,6 +856,7 @@ window.PUBS = [
 },
 {
 "n": 98,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/19950626_COMCON5_Mobile.pdf",
 "authors": "Chamzas C., Salkintzis A.K., Koukourlis C.",
 "title": "An energy Saving Protocol for Mobile Data Networks",
 "venue": "International Conference on Advances in Communication Control COMCON 5, 26-30, June 1995. pp 511-522",
@@ -786,6 +865,7 @@ window.PUBS = [
 },
 {
 "n": 99,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/19950626_COMCON5_skew.pdf",
 "authors": "Gatos B., Papamarkos N. and Chamzas C.",
 "title": "Skew Detection of Digitized Documents Using Cross-Correlation",
 "venue": "International Conference on Advances in Communication Control COMCON 5, 26-30, June 1995, pp124-130",
@@ -794,6 +874,7 @@ window.PUBS = [
 },
 {
 "n": 100,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/19950602_Artbase_cnf.pdf",
 "authors": "Kekkeris G., Bakalidis A. and Chamzas C.",
 "title": "ArtBase: An Interactive Mult i media Art Guide - Short Evaluation Report",
 "venue": "International Symposium in 'Improving the Cost-Effectiveness of Multimedia in Education and Training' June 1995, Thessaloniki. (Accepted based on Summary)",
@@ -802,6 +883,7 @@ window.PUBS = [
 },
 {
 "n": 101,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/19950620_IEEE_cnf.pdf",
 "authors": "Strouthopoulos C., Papamarkos N. and Chamzas C.",
 "title": "Identification of Text-Only Areas in Mixed Type Documents",
 "venue": "1995 IEEE Workshop on Nonlinear Signal and Image Processing, June 20-22, 1995",
@@ -818,6 +900,7 @@ window.PUBS = [
 },
 {
 "n": 103,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/199503_ieee.pdf",
 "authors": "Duttweiler D.L., Chamzas C.",
 "title": "Probability Estimation in Arithmetic and Adaptive Huffman Encoders",
 "venue": "IEEE Transactions on Image Processing,Vol. 4 No 3, pp 237-246 March 1995",
@@ -826,6 +909,7 @@ window.PUBS = [
 },
 {
 "n": 104,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/19940208_SPIE_cnf.pdf",
 "authors": "Bakalidis A., Tsompanopoulos A., Chamzas C.",
 "title": "A Bilevel Document Archiving System Using JBIG",
 "venue": "Proceedings of SPIE, High-Speed Networking and Multimedia Computing, San Jose, California, 8-10 February 1994, pp 392-400",
@@ -834,6 +918,7 @@ window.PUBS = [
 },
 {
 "n": 105,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/19931216_patra_cnf.pdf",
 "authors": "Bakalidis A., Tsompanopoulos A., Chamzas C.",
 "title": "JBIG for Windows",
 "venue": "Proceedings of the 4-th Greek Conference on Information Technologies, Multimedia Session, Patra 16-19 December 1993, pp 119-126",
@@ -842,6 +927,7 @@ window.PUBS = [
 },
 {
 "n": 106,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/19931113_Athens_cnf.pdf",
 "authors": "Kekkeris G., Chamzas C.",
 "title": "Digitalised Works of Art",
 "venue": "Proceedings of the Scientific Symposium on Art and Technology, Athens 13-14 November 1993, pp 134-144 & 382-399",
@@ -850,6 +936,7 @@ window.PUBS = [
 },
 {
 "n": 107,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/199204_Image_communication.pdf",
 "authors": "H. Hampel, R. Arps, Chamzas C. et. al.",
 "title": "Technical features of the JBIG standard for progressive bi-level image compression",
 "venue": "Signal Process.: Image Communication Journal, Vol. 4, no. 2, pp. 103-111, April 1992",
@@ -858,6 +945,7 @@ window.PUBS = [
 },
 {
 "n": 108,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/198906_IEEE_SAC.pdf",
 "authors": "Chamzas C., Duttweiler D.L.",
 "title": "Encoding Facsimile Images for Packet-Switched Networks",
 "venue": "IEEE Journal on Selected Areas in Communications, Vol. SAC-7, No. 5, pp 857-864, June 1989",
@@ -866,6 +954,7 @@ window.PUBS = [
 },
 {
 "n": 109,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/198812_GLOBECOM_ieee_cnf.pdf",
 "authors": "Chamzas C., Duttweiler D.L.",
 "title": "Progressive Encoding of Facsimile Images Using Edge Decomposition (PED )",
 "venue": "IEEE GLOBECOM-88 (pp 31.4.1-31.4.5), November 28 -December 1, 1988, Hollywood, Florida",
@@ -882,6 +971,7 @@ window.PUBS = [
 },
 {
 "n": 111,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/19880801_IEEE_Com_nop.pdf",
 "authors": "Chamzas C., P. R. Trischitta",
 "title": "Jitter Accumulation and Loop Experiments for Digital Optoelectronic Regenerators: A Theoretical Model",
 "venue": "Submitted (accepted with changes) for publication in IEEE Transactions on Communications",
@@ -890,6 +980,7 @@ window.PUBS = [
 },
 {
 "n": 112,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/198802_IEEE_COM.pdf",
 "authors": "Trischitta P. R., P. Sannuti and Chamzas C.",
 "title": "A Circulating Loop Experimental Technique to Simulate the Jitter Accumulation of a Chain of Fiber Optic Regenerators",
 "venue": "IEEE Transactions on Communications, Vol. COM-36, No.2, February 1988, pp 205-213",
@@ -898,6 +989,7 @@ window.PUBS = [
 },
 {
 "n": 113,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/198507_IEEE_COM.pdf",
 "authors": "D.A.Fishman, Rosenberg R.L. and Chamzas C.",
 "title": "Analysis of Jitter-Peaking Effects in Digital Long-Haul Transmission Systems Using SAW Filter Retiming",
 "venue": "IEEE Transactions on Communications, Vol. COM-33, No.7, July 1985, pp 654-664",
@@ -906,6 +998,7 @@ window.PUBS = [
 },
 {
 "n": 114,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/198501_bell.pdf",
 "authors": "Chamzas C.",
 "title": "Accumulation of Jitter: A Stochastic Model",
 "venue": "AT&T Technical Journal, Vol. 64, No. 1 Part 1, pp. 43-76, January 1985",
@@ -914,6 +1007,7 @@ window.PUBS = [
 },
 {
 "n": 115,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/198412_IEEE_SAC_LT.pdf",
 "authors": "Rosenberg R.L., Chamzas C. and D.A.Fishman",
 "title": "Timing Recovery with SAW Transversal Filters in the Regeneration of Undersea Long-Haul Fiber Transmission Systems",
 "venue": "IEEE/OSA Journal of Lightwave Technology, Special Issue on Undersea Lightwave Communications, Vol. LT-2, No. 6, pp. 917-925, December 1984, (also published in the Joint Issue of IEEE Journal on Selected Areas in Communications, Vol. SAC-2, No. 1 )",
@@ -922,6 +1016,7 @@ window.PUBS = [
 },
 {
 "n": 116,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/198412_SIAM.pdf",
 "authors": "Xu W.Y., Chamzas C.",
 "title": "On Periodic Discrete Prolate Spheroidal Sequences",
 "venue": "SIAM Journal on Applied Mathematics, Vol. 44, No. 6, pp. 1210-1217, December 1984",
@@ -930,6 +1025,7 @@ window.PUBS = [
 },
 {
 "n": 117,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/19840627_Athens_cnf.pdf",
 "authors": "Chamzas C., Trischitta P.R.",
 "title": "Simulation of a Chain of Digital Optoelectronic Regenerators",
 "venue": "International 84 Athens Conference on Modeling and Simulation, (pp 215-234), Athens, June 27-29, 1984",
@@ -938,6 +1034,7 @@ window.PUBS = [
 },
 {
 "n": 118,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/198404_ieee.pdf",
 "authors": "Chamzas C., Xu W.Y.",
 "title": "An Improved Version of Papoulis - Gercheberg Algorithm on Band-Limited Extrapolation",
 "venue": "IEEE Transactions on Acoustics, Speech and Signal Processing, Vol. ASSP-32, No.2, pp. 437-440, April 1984",
@@ -946,6 +1043,7 @@ window.PUBS = [
 },
 {
 "n": 119,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/198310_ieee.pdf",
 "authors": "Xu W.Y., Chamzas C.",
 "title": "On the Extrapolation of Band-Limited Functions with Energy Constraints",
 "venue": "IEEE Transactions on Acoustics, Speech and Signal Processing, Vol. ASSP-31, No.5, pp 1222-1234, October 1983",
@@ -954,6 +1052,7 @@ window.PUBS = [
 },
 {
 "n": 120,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/198011_conf.pdf",
 "authors": "Papoulis A., K.Y.Huang, Chamzas C.",
 "title": "Adaptive Clutter Elimination",
 "venue": "Seventh Strategic Space Symposium (S -VII), November 4, 5 and 6, 1980, SRI International, Menlo Park, CA",
@@ -962,6 +1061,7 @@ window.PUBS = [
 },
 {
 "n": 121,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/197910_ieee.pdf",
 "authors": "Papoulis A. and Chamzas C.",
 "title": "Detection of Hidden Periodicities by Adaptive Extrapolation",
 "venue": "IEEE Transactions on Acoustics, Speech and Signal Processing. Vol. ASSP-27, No.5, pp. 492-500, October 1979",
@@ -970,6 +1070,7 @@ window.PUBS = [
 },
 {
 "n": 122,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/197904_Ultrasonic.pdf",
 "authors": "Papoulis A. and Chamzas C.",
 "title": "Improvement of Range Resolution by Spectral Extrapolation",
 "venue": "Ultrasonic Imaging, Vol. 1, No. 2, pp. 121-135, April 1979",
@@ -978,6 +1079,7 @@ window.PUBS = [
 },
 {
 "n": 123,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/197806_ieee.pdf",
 "authors": "Chamzas C.",
 "title": "Parasitic Spectral Lines in High Speed Generation of Binary Maximum Length Sequences",
 "venue": "IEEE Transactions on Communications, Vol COM-26, No. 6, pp. 922-925, June 1978",
@@ -986,6 +1088,7 @@ window.PUBS = [
 },
 {
 "n": 124,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/197806_Ultrasonic_conf.pdf",
 "authors": "Papoulis A. and Chamzas C.",
 "title": "Improvement of Range Resolution by Spectral Extrapolation",
 "venue": "Third International Symposium on Ultrasonic Imaging and Tissue Characterization, June 5-7, 1978, National Bureau of Standards, Gaithersburg, Md",
@@ -994,6 +1097,7 @@ window.PUBS = [
 },
 {
 "n": 125,
+"pdf": "http://dsp.ee.duth.gr/~chamzas/chamzas_pdfs/publications/197805_conf.pdf",
 "authors": "Papoulis A. and Chamzas C.",
 "title": "Adaptive Extrapolation and Hidden Periodicities",
 "venue": "RADC Spectral Estimation Workshop, Headquarters Rome Air Development Center, Griffiss Air Force Base, N.Y., April 1978",
